@@ -12,8 +12,8 @@ Avec le profil `dev`, l'application utilise H2 en mémoire. L'authentification e
 
 ```powershell
 $env:ADMIN_USERNAME = "admin"
-$env:ADMIN_PASSWORD = "<mot-de-passe-local>"
-$env:JWT_SECRET = "<secret-aleatoire-d-au-moins-32-caracteres>"
+$env:ADMIN_PASSWORD = "1234"
+$env:JWT_SECRET = "aleatoire"
 .\mvnw.cmd spring-boot:run
 ```
 
