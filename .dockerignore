@@ -1,0 +1,9 @@
+.git
+.gitignore
+.mvn
+.vscode
+target
+*.log
+.env
+.env.*
+!.env.example
